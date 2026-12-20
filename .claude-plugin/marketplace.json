@@ -1,0 +1,14 @@
+{
+  "name": "automations-mailchimp-skills",
+  "description": "Mailchimp Skills from Automations.app",
+  "owner": {
+    "name": "Automations.app"
+  },
+  "plugins": [
+    {
+      "name": "mailchimp-skills",
+      "source": ".",
+      "description": "12 Mailchimp skills for audience and consent, segmentation, email campaigns, automation flows, ecommerce, experiments, reporting, deliverability and read-only Marketing API planning."
+    }
+  ]
+}

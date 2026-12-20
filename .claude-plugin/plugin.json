@@ -1,0 +1,26 @@
+{
+  "name": "mailchimp-skills",
+  "displayName": "Mailchimp Skills – Automations.app",
+  "version": "1.0.0",
+  "description": "12 Mailchimp skills for audience and consent, segmentation, email campaigns, automation flows, ecommerce, experiments, reporting, deliverability and read-only Marketing API planning.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Mailchimp",
+    "email marketing",
+    "Mailchimp automation",
+    "Mailchimp segmentation",
+    "Mailchimp campaigns",
+    "email deliverability",
+    "ecommerce email",
+    "email A/B testing",
+    "Mailchimp reporting",
+    "Mailchimp Marketing API"
+  ]
+}
